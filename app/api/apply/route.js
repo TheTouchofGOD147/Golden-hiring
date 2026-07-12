@@ -68,7 +68,7 @@ ${experience}
             
             <div style="background:#166534;color:#ffffff;padding:20px;">
               <h2 style="margin:0;font-size:22px;">New Job Application</h2>
-              <p style="margin:6px 0 0;color:#dcfce7;">Mooney Agrifarm Careers</p>
+              <p style="margin:6px 0 0;color:#dcfce7;">Golden Harvest Grove Careers</p>
             </div>
 
             <div style="padding:22px;">
@@ -116,7 +116,7 @@ Golden Harvest Grove Human Resources
             
             <div style="background:#166534;color:#ffffff;padding:20px;">
               <h2 style="margin:0;font-size:22px;">Application Received</h2>
-              <p style="margin:6px 0 0;color:#dcfce7;">Mooney Agrifarm Human Resources</p>
+              <p style="margin:6px 0 0;color:#dcfce7;">Golden Harvest Grove Human Resources</p>
             </div>
 
             <div style="padding:22px;">
@@ -133,7 +133,7 @@ Golden Harvest Grove Human Resources
 
               <p style="margin-top:22px;">
                 Thank you,<br />
-                <strong>Mooney Agrifarm Human Resources</strong>
+                <strong>Golden Harvest Grove Human Resources</strong>
               </p>
             </div>
           </div>
